@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
   <img src="./github-banner.png" alt="Aditya Srivastava — Data Analytics, Python and AI/ML" width="100%" />
   <br />
   <a href="https://github.com/Adityaa1001"><img src="https://img.shields.io/badge/GitHub-Adityaa1001-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
@@ -8,14 +8,14 @@
   <h3>Data Analytics&nbsp; · &nbsp;Python&nbsp; · &nbsp;AI &amp; Machine Learning</h3>
   <p><strong>MCA Candidate · SRM Institute of Science and Technology · 2025–2027</strong></p>
   <p>
-    <a href="#overview">Overview</a> &nbsp;·&nbsp;
-    <a href="#dashboard">Dashboard</a> &nbsp;·&nbsp;
-    <a href="#projects">Projects</a> &nbsp;·&nbsp;
-    <a href="#skills">Skills</a> &nbsp;·&nbsp;
-    <a href="#experience">Internships</a> &nbsp;·&nbsp;
-    <a href="#education">Education</a> &nbsp;·&nbsp;
-    <a href="#certifications">Certifications</a> &nbsp;·&nbsp;
-    <a href="#connect">Connect</a>
+    <a href="#overview"> Overview </a> &nbsp;·&nbsp;
+    <a href="#dashboard"> Dashboard </a> &nbsp;·&nbsp;
+    <a href="#projects"> Projects </a> &nbsp;·&nbsp;
+    <a href="#skills"> Skills </a> &nbsp;·&nbsp;
+    <a href="#experience"> Internships </a> &nbsp;·&nbsp;
+    <a href="#education"> Education </a> &nbsp;·&nbsp;
+    <a href="#certifications"> Certifications </a> &nbsp;·&nbsp;
+    <a href="#connect"> Connect </a>
   </p>
 </div>Overview
 Applies EDA and statistical methods in Python and SQL to structured and unstructured datasets, flagging anomalies and surfacing patterns for decision-making. Designed StockLens, a Streamlit dashboard tracking 20 NSE/BSE stocks with live index data and volatility analysis. Builds Power BI and Excel visualizations to translate raw data into audit-ready insights.
